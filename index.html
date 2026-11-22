@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>OKTAY KARABİNA - YAZILIM MÜHENDİSİ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Unbounded:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/foto.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div
+        class="d-flex justify-content-between align-items-center gap-3 mb-5 pb-lg-4"
+      >
+        <div class="d-flex align-items-center">
+          <i class="fa-solid fa-circle fg-success"></i>
+          <span class="mx-2">Yeni projelere açığım</span>
+        </div>
+        <button
+          class="btn btn-line btn-sm no-print"
+          id="theme"
+          type="button"
+          aria-label="Koyu temaya geç"
+        >
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <header class="hero mb-5 pb-lg-4">
+        <figure class="photo">
+          <span class="photo-fallback" aria-hidden="true">AS</span>
+          <img
+            src="oktaykarabina.jpg"
+            alt="Oktay Karabina'nın portresi"
+            width="800"
+            height="1000"
+            onerror="this.remove()"
+          />
+        </figure>
+        <h1>Oktay Karabina<span>ürün tasarımcısı</span></h1>
+        <p class="intro">
+          Karmaşık işleri sade ekranlara dönüştürüyorum. Araştırmadan yayına
+          kadar mobil ve web ürünleri tasarlıyorum.
+        </p>
+        <div class="hero-actions d-flex flex-wrap gap-2 mt-4 no-print">
+          <a class="btn btn-brand" href="mailto:merhaba@ornek.com"
+            >E-posta gönder</a
+          >
+          <a class="btn btn-line big" href="#">CV’yi indir</a>
+        </div>
+      </header>
+
+      <div class="row g-3">
+        <div class="col-lg-8">
+          <section class="cell about">
+            <h2>Hakkımda</h2>
+            <p>
+              Altı yıldır kullanıcı ihtiyaçlarını anlaşılır arayüzlere
+              çeviriyorum. Mühendis ekiplerle yakın çalışır, fikirleri hızlıca
+              prototipleyip gerçek kullanıcılarla test ederim.
+            </p>
+          </section>
+        </div>
+        <div class="col-lg-4">
+          <section class="cell contact">
+            <h2>İletişim</h2>
+            <ul>
+              <li><a href="mailto:merhaba@ornek.com">merhaba@ornek.com</a></li>
+              <li>+90 555 000 00 00</li>
+              <li>İstanbul, Türkiye</li>
+              <li><a href="#">linkedin.com/in/kullaniciadi</a></li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="col-lg-4 order-lg-2">
+          <section class="cell">
+            <h2>Beceriler</h2>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge">Figma</span
+              ><span class="badge">Kullanıcı araştırması</span
+              ><span class="badge">Prototipleme</span>
+              <span class="badge">HTML &amp; CSS</span
+              ><span class="badge">Tasarım sistemleri</span>
+            </div>
+          </section>
+        </div>
+        <div class="col-lg-8 order-lg-1">
+          <section class="cell">
+            <h2>Deneyim</h2>
+            <article class="job row g-1">
+              <div class="col-md-3 when pt-1">2023 – Şimdi</div>
+              <div class="col-md-9">
+                <h3>Kıdemli ürün tasarımcısı</h3>
+                <div class="org mb-1">Şirket Adı, İstanbul</div>
+                <p class="mb-0">
+                  Ödeme ürününün tasarım ekibine liderlik ediyorum.
+                </p>
+                <p class="more">
+                  Ödeme akışını yeniden tasarlayarak tamamlama oranını %18
+                  artırdım ve 12 kişilik ekibin ortak tasarım sistemini kurdum.
+                </p>
+                <button class="toggle" type="button" aria-expanded="false">
+                  Detayları göster
+                </button>
+              </div>
+            </article>
+            <article class="job row g-1">
+              <div class="col-md-3 when pt-1">2020 – 2023</div>
+              <div class="col-md-9">
+                <h3>Ürün tasarımcısı</h3>
+                <div class="org mb-1">Başka Şirket, Ankara</div>
+                <p class="mb-0">
+                  Mobil uygulamanın onboarding ve profil deneyimini tasarladım.
+                </p>
+                <p class="more">
+                  Haftalık kullanıcı görüşmeleri yürüttüm ve bulguları ürün
+                  kararlarına taşıdım.
+                </p>
+                <button class="toggle" type="button" aria-expanded="false">
+                  Detayları göster
+                </button>
+              </div>
+            </article>
+            <article class="job row g-1">
+              <div class="col-md-3 when pt-1">2018 – 2020</div>
+              <div class="col-md-9">
+                <h3>Arayüz tasarımcısı</h3>
+                <div class="org mb-1">Ajans Adı, İzmir</div>
+                <p class="mb-0">
+                  Otuzdan fazla kurumsal web sitesi tasarladım ve yayına aldım.
+                </p>
+              </div>
+            </article>
+          </section>
+        </div>
+
+        <div class="col-md-6">
+          <section class="cell proj">
+            <h2>Proje</h2>
+            <h3>Bütçe uygulaması</h3>
+            <p>Harcamaları üç dokunuşta kaydeden mobil uygulama tasarımı.</p>
+            <a class="fw-bold" href="#">Vaka çalışmasını oku</a>
+          </section>
+        </div>
+        <div class="col-md-6">
+          <section class="cell proj">
+            <h2>Proje</h2>
+            <h3>Açık kaynak ikon seti</h3>
+            <p>400 ikonluk, ücretsiz ve düzenlenebilir bir set.</p>
+            <a class="fw-bold" href="#">GitHub’da gör</a>
+          </section>
+        </div>
+        <div class="col-md-6">
+          <section class="cell edu">
+            <h2>Eğitim</h2>
+            <h3>Endüstri ürünleri tasarımı, lisans</h3>
+            <p class="mb-0">Üniversite Adı, 2014 – 2018</p>
+          </section>
+        </div>
+        <div class="col-md-6">
+          <section class="cell edu">
+            <h2>Diller</h2>
+            <h3>Türkçe</h3>
+            <p>Ana dil</p>
+            <h3>İngilizce</h3>
+            <p class="mb-0">İleri düzey</p>
+          </section>
+        </div>
+      </div>
+      <footer class="mt-4">© Ad Soyad</footer>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
